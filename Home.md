@@ -1,6 +1,6 @@
 # Welcome to the wiki by QuantumbyQueeNikki !
 
-## # From Kites to Qubits — Makara Sankranti 2026
+## From Kites to Qubits — Makara Sankranti 2026
 
 Today, 2026-01-14, we celebrate Makara Sankranti — a festival that marks the Sun’s steady journey northward and the start of a new agricultural cycle. In my home state of Gujarat, the sky fills with colourful kites as everyone races to catch the wind and rise a little higher. (Read more: [Makara Sankranti 2026 — Indian Express](https://indianexpress.com/article/india/makar-sankranti-2026-january-14-stories-science-celebrations-bihu-lohri-10472362/#:~:text=The%20festival%20marks%20the%20Sun%27s,of%20a%20new%20agricultural%20cycle.))
 
